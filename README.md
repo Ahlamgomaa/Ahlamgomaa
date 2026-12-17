@@ -1,9 +1,14 @@
 # Hi, I'm Ahlam Gomaa 👋📱
-Android & Mobile Developer
 
-I am a passionate Mobile Application Developer with a strong background in building scalable, modern, and user-friendly mobile applications. I graduated from the Faculty of Computer Science and Artificial Intelligence with Excellent with Honors and ranked 1st in my university. Currently, I am continuing my journey through the intensive 9-Month Professional Training Program at ITI in the Mobile Applications Development Native Track.
+## Android Native Developer
 
-I enjoy transforming ideas into real applications using modern mobile technologies, clean architecture principles, and responsive UI/UX designs.
+I specialize in building Android applications with **Kotlin, Java, and Jetpack Compose**, with two years of experience working with **Flutter and Dart**.
+
+I graduated from **Matrouh University** with **Excellent with Honors**, ranking **first in my graduating class**, and completed **ITI's Mobile Application Development Native Track**.
+
+I enjoy building maintainable, scalable, and user-friendly mobile applications using **MVVM, Clean Architecture, Coroutines, Flow, Room, Retrofit, and Firebase**.
+
+I am open to **full-time, part-time, and freelance** Android/mobile opportunities, **remote or on-site**, inside or outside Egypt.
 
 ## 🛠️ Languages and Tools:
 - Kotlin
@@ -80,6 +85,8 @@ A native iOS sports application that allows users to explore sports categories, 
 ### Architecture:
 Developed using Swift, MVP Architecture, Alamofire, Core Data, and UIKit.
 
-# 📫 Connect with Me:
-- LinkedIn: https://www.linkedin.com/in/ahlam-gomaa/
-- Email: ahlamgomaa304@gmail.com
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/ahlam-gomaa-senosy/
+- Portfolio: https://ahlam-android-portfolio-topaz.vercel.app/
+- GitHub: https://github.com/Ahlamgomaa

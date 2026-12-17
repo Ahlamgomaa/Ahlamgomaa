@@ -11,28 +11,85 @@ I enjoy building maintainable, scalable, and user-friendly mobile applications u
 I am open to **full-time, part-time, and freelance** Android/mobile opportunities, **remote or on-site**, inside or outside Egypt.
 
 ## 🛠️ Languages and Tools:
+
 - Kotlin
 - Java
-- Dart
-- Flutter
-- Android SDK
 - Jetpack Compose
-- Firebase
-- REST APIs
-- Retrofit
-- Room Database
-- Git & GitHub
+- Android SDK
+- XML
+- Coroutines & Flow
 - MVVM
 - Clean Architecture
-- Cubit / BLoC
-
+- Room Database
+- Retrofit & REST APIs
+- Firebase
+- Dependency Injection / Hilt
+- Git & GitHub
+- Flutter
+- Dart
+- BLoC / Cubit
 
 # 🚀 Featured Mobile Projects
 
-## 1. [Trek (Flutter)](https://github.com/3bary/trek)
-A smart tourism mobile application that generates personalized travel recommendations and helps users explore places based on their interests.
+## 1. [Medsy (Android)](https://github.com/Medsy-iTi/Medsy-Android)
+
+ITI graduation project connecting patients with nearby pharmacies, with medicine search, offers and alternatives, prescription scanning, AI-powered search, and real-time ordering.
+
+**Role:** Android team member.
 
 ### Features:
+
+- Medicine search with offers and alternatives
+- Prescription scanning
+- AI-powered search
+- Real-time ordering from nearby pharmacies
+
+## 2. [Yummi (Android)](https://github.com/Ahlamgomaa/Food-Planner)
+
+An offline-first food planning and meal management application designed to simplify everyday meal organization and recipe discovery.
+
+### Features:
+
+- Meal planning and recipe discovery
+- Favorites
+- Search filters
+- Guest mode
+- Reactive network monitoring
+- Offline-first experience
+
+### Architecture:
+
+Built using **MVP + RxJava3**, with Retrofit, Room Database, and Firebase Authentication/Firestore.
+
+## 3. [SkyFlow (Android)](https://github.com/Ahlamgomaa/Weather-App)
+
+A weather application providing current weather conditions, forecasts, location-based weather updates, and weather alerts.
+
+### Features:
+
+- Current weather and forecasts
+- Location/maps integration
+- Weather alerts
+- Favorites
+- Arabic/English localization
+- Offline caching
+
+### Architecture:
+
+Built with **Kotlin + Jetpack Compose + MVVM + StateFlow/Coroutines**, using Retrofit and Room.
+
+## 4. [Dukkan (Android)](https://github.com/Dukkan-ITI/Dukkan)
+
+Android e-commerce application developed with a team during ITI training, focusing on a complete shopping experience and collaborative Android development.
+
+## 5. [Trek (Flutter)](https://github.com/3bary/trek)
+
+A smart tourism mobile application that generates personalized travel recommendations and helps users plan trips based on their interests.
+
+**Role:** Flutter App Developer / contributor.
+
+### Features:
+
 - Personalized recommendations
 - Authentication system
 - Favorites with offline caching
@@ -41,49 +98,27 @@ A smart tourism mobile application that generates personalized travel recommenda
 - Interest-based trip generation
 
 ### Architecture:
-Built using Flutter, BLoC/Cubit State Management, Clean Architecture, Dio, and GoRouter.
 
+Built using Flutter, BLoC/Cubit state management, Clean Architecture, Dio, and GoRouter.
 
-## 2. [Yummi (Android)](https://github.com/Ahlamgomaa/Food-Planner)
-A modern food planning and meal management application designed to simplify everyday meal organization.
+# Other Mobile Projects
 
-### Features:
-- Meal planning
-- Recipe browsing
-- Local data persistence
-- Smooth and responsive UI
-- API integration
+## [Sports App (iOS)](https://github.com/Alaa7Hany/MAD46_Sports)
 
-### Architecture:
-Native Android application developed using Kotlin, MVVM Architecture, Retrofit, and Room Database.
-
-
-## 3. [SkyFlow (Android)](https://github.com/Ahlamgomaa/Weather-App)
-A weather forecasting application delivering real-time weather updates with clean and user-friendly interfaces.
+An iOS/Swift team project: a sports application that displays leagues, fixtures, teams, and players.
 
 ### Features:
-- Real-time weather data
-- Location services
-- Hourly and daily forecasts
-- Dynamic weather updates
-- Offline caching support
+
+- Leagues listing
+- Fixtures display
+- Teams information
+- Player details
+- Favorites management
+- Live match notifications
 
 ### Architecture:
-Built using Kotlin with MVVM architecture principles and modern Android development practices.
 
-
-## 4. [Sports App (iOS)](https://github.com/Alaa7Hany/MAD46_Sports)
-A native iOS sports application that allows users to explore sports categories, leagues, and match fixtures with favorite management support.
-
-### Features:
-- Browse sports leagues and fixtures
-- Favorite leagues management
-- API integration
-- Smooth onboarding experience
-- Animated splash screen
-
-### Architecture:
-Developed using Swift, MVP Architecture, Alamofire, Core Data, and UIKit.
+Built using Swift, MVP Architecture, Alamofire, Core Data, and UIKit.
 
 ## 📫 Connect with Me
 
